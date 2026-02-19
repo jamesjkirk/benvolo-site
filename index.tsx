@@ -1,0 +1,1 @@
+// Logic moved to inline script in index.html for maximum compatibility across static hosts.
